@@ -1,14 +1,91 @@
-.steps h2{
-    text-align:center;
+.steps {
+    background: #ffffff;
+    padding: 120px 0;
+    font-family: "Inter", sans-serif;
   }
-  .steps .cards{
-    margin-top:48px;
-    display:grid;
-    grid-template-columns:repeat(4,1fr);
-    gap:24px;
+  
+  .steps__container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
   }
-  .steps .card{
-    text-align:center;
-    padding:32px 20px;
+  
+  /* TITLE */
+  .steps__subtitle {
+    color: #8b5cf6;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+  
+  .steps__title {
+    font-size: 40px;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 80px;
+  }
+  
+  /* GRID */
+  .steps__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+  }
+  
+  /* CARD */
+  .steps__card {
+    background: #ffffff;
+    padding: 44px 28px;
+    border-radius: 14px;
+    border: 1px solid #f1f1f1;
+    transition: 0.3s ease;
+  }
+  
+  .steps__card h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 14px;
+  }
+  
+  .steps__card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #6b7280;
+  }
+  
+  /* ICON */
+  .steps__icon {
+    font-size: 28px;
+    color: #111827;
+    margin-bottom: 24px;
+  }
+  
+  /* ACTIVE CARD (2-CARD) */
+  .steps__card--active {
+    box-shadow: 0 40px 90px rgba(0, 0, 0, 0.25);
+    transform: translateY(-10px);
+    border: none;
+  }
+  
+  /* RESPONSIVE */
+  @media (max-width: 1024px) {
+    .steps__grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .steps {
+      padding: 90px 20px;
+    }
+  
+    .steps__title {
+      font-size: 32px;
+    }
+  
+    .steps__grid {
+      grid-template-columns: 1fr;
+    }
   }
   

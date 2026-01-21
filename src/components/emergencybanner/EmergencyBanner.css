@@ -1,0 +1,59 @@
+.emergency-banner {
+    position: relative;
+    width: 100%;
+    height: 499px;
+    background-image: url("https://img.freepik.com/free-photo/stethoscope-clean-table-doctor-work-tool-generative-ai_188544-12525.jpg?semt=ais_hybrid&w=740&q=80");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.45);
+  }
+  
+  .content {
+    text-align: center;
+    color: #fff;
+    z-index: 2;
+    max-width: 700px;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .content h2 {
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+  
+  .content p {
+    font-size: 17px;
+    margin-bottom: 28px;
+    line-height: 1.55;
+    opacity: 0.9;
+  }
+  
+  .btn-call {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #8a41f5;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 500;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  
+  .btn-call:hover {
+    background: #a257fb;
+  }
+  

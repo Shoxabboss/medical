@@ -1,18 +1,140 @@
-.reviews h2{
-    text-align:center;
+* {
+    box-sizing: border-box;
   }
-  .reviews .wrapper{
-    margin-top:48px;
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:32px;
+  
+  .rewievs {
+    width: 1440px;
+    height: 656px;
+    background: #ffffff;
+    padding: 60px 121px;
+    display: flex;
+    gap: 82px;
+    margin: 0 auto;
   }
-  .reviews .list{
-    display:flex;
-    flex-direction:column;
-    gap:16px;
+  
+  /* LEFT */
+  .rewievs__left {
+    width: 420px;
   }
-  .reviews .card{
-    padding:24px;
+  
+  .rewievs__badge {
+    color: #8e44ec;
+    font-weight: 600;
+    font-size: 14px;
+  }
+  
+  .rewievs__title {
+    margin-top: 10px;
+    font-size: 36px;
+    font-weight: 700;
+    color: #111;
+    line-height: 44px;
+  }
+  
+  .rewievs__list {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  
+  .rewievs__item {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 18px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  }
+  
+  .rewievs__item.active {
+    outline: 2px dotted #e5e5e5;
+  }
+  
+  .rewievs__item img {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  
+  .rewievs__info h4 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #111;
+  }
+  
+  .rewievs__info p {
+    font-size: 14px;
+    color: #777;
+  }
+  
+  .rewievs__stars {
+    margin-left: auto;
+    display: flex;
+    gap: 4px;
+    color: #f7b731;
+  }
+  
+  /* RIGHT */
+  .rewievs__right {
+    flex: 1;
+    position: relative;
+  }
+  
+  .rewievs__nav {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: flex;
+    gap: 12px;
+  }
+  
+  .rewievs__nav button {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  
+  .rewievs__nav .prev {
+    background: #ffffff;
+    border: 1px solid #ddd;
+  }
+  
+  .rewievs__nav .next {
+    background: #8e44ec;
+    color: #fff;
+  }
+  
+  .rewievs__content {
+    margin-top: 80px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+    padding: 48px;
+  }
+  
+  .rewievs__content h3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 12px;
+  }
+  
+  .rewievs__content .stars {
+    color: #f7b731;
+    display: flex;
+    gap: 6px;
+    margin-bottom: 20px;
+  }
+  
+  .rewievs__content p {
+    font-size: 15px;
+    line-height: 26px;
+    color: #555;
+    margin-bottom: 18px;
   }
   

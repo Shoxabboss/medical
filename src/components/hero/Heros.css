@@ -1,20 +1,94 @@
-.hero{
-    padding:100px 0;
+.hero {
+    padding: 70px 0;
   }
-  .hero .container{
-    display:grid;
-    grid-template-columns:1.1fr 0.9fr;
-    gap:60px;
-    align-items:center;
+  
+  .hero-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
   }
-  .hero h1 span{color:var(--c1)}
-  .hero p{
-    margin:24px 0 32px;
-    max-width:460px;
+  
+  .hero-left h1 {
+    font-size: 44px;
+    line-height: 1.2;
+    margin-bottom: 16px;
   }
-  .hero .image{
-    height:360px;
-    border-radius:24px;
-    background:var(--c6);
+  
+  .hero-left h1 span {
+    color: #7c5cff;
+  }
+  
+  .hero-left p {
+    color: #666;
+    font-size: 14px;
+    max-width: 420px;
+    margin-bottom: 24px;
+  }
+  
+  .hero-actions {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+  
+  .btn-main {
+    background: #7c5cff;
+    color: #fff;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+  }
+  
+  .btn-video {
+    background: #f2f2f2;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+  }
+  
+  .hero-stats {
+    display: flex;
+    gap: 40px;
+  }
+  
+  .hero-stats div b {
+    display: block;
+    color: #7c5cff;
+    font-size: 18px;
+  }
+  
+  .hero-stats div span {
+    font-size: 13px;
+    color: #666;
+  }
+  
+  /* right */
+  .hero-right {
+    position: relative;
+  }
+  
+  .hero-right img {
+    width: 420px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 16px;
+  }
+  
+  .badge {
+    position: absolute;
+    bottom: 20px;
+    left: -40px;
+    background: #fff;
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  }
+  
+  .badge span {
+    color: #7c5cff;
+    display: block;
+    font-size: 12px;
   }
   

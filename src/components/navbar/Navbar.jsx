@@ -1,17 +1,23 @@
 import "./Navbar.css";
 
-export default function Navbar(){
+export default function Navbar() {
   return (
-    <header className="navbar">
-      <div className="container">
-        <h5 style={{color:"var(--c1)"}}>MedClinic</h5>
-        <ul>
-          <li>Home</li>
-          <li>Service</li>
-          <li>About</li>
-          <li>Doctors</li>
-        </ul>
-        <button className="btn">Sign up</button>
+    <header className="header">
+      <div className="container header-wrap">
+        <div className="logo">Med<span>Clinic</span></div>
+
+        <nav className="nav-links">
+          <a className="active">Home</a>
+          <a>Service</a>
+          <a>About</a>
+          <a>Doctors</a>
+        </nav>
+
+        <div className="right">
+          <a className="login">Login</a>
+          <button className="signup">Sign up</button>
+          <span className="lang">EN ▾</span>
+        </div>
       </div>
     </header>
   );

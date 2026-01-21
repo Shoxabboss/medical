@@ -1,17 +1,56 @@
-.services h2{
-    text-align:center;
-  }
-  .services .cards{
-    margin-top:48px;
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:32px;
-  }
-  .services .card{
-    text-align:center;
-    padding:36px 24px;
-  }
-  .services .card h5{
-    margin:20px 0 12px;
-  }
-  
+.services {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.services-sub {
+  color: #7c5cff;
+  font-size: 13px;
+}
+
+.services h2 {
+  font-size: 32px;
+  margin: 10px 0;
+}
+
+.services-text {
+  font-size: 14px;
+  color: #666;
+  max-width: 480px;
+  margin: 0 auto 50px;
+}
+
+.services-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.service-card {
+  background: #fff;
+  padding: 32px 24px;
+  border-radius: 16px;
+  width: 260px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+.service-card .icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 20px;
+  background: #f4f1ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.service-card h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 13px;
+  color: #666;
+}

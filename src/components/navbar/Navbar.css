@@ -1,23 +1,63 @@
-.navbar{
-    height:80px;
-    display:flex;
-    align-items:center;
+.header {
+    padding: 20px 0;
   }
-  .navbar .container{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
+  
+  .header-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
   }
-  .navbar ul{
-    display:flex;
-    gap:32px;
-    list-style:none;
+  
+  /* logo */
+  .logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #7c5cff;
   }
-  .navbar li{
-    font-weight:500;
-    cursor:pointer;
+  
+  .logo span {
+    color: #000;
   }
-  .navbar .btn{
-    margin-left:24px;
+  
+  /* links */
+  .nav-links {
+    display: flex;
+    gap: 28px;
+  }
+  
+  .nav-links a {
+    font-size: 14px;
+    font-weight: 500;
+    color: #555;
+  }
+  
+  .nav-links .active {
+    color: #000;
+  }
+  
+  /* right */
+  .right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  
+  .login {
+    font-size: 14px;
+    color: #555;
+  }
+  
+  .signup {
+    background: #7c5cff;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+  }
+  
+  .lang {
+    font-size: 13px;
+    color: #555;
   }
   

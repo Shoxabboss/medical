@@ -1,0 +1,20 @@
+.doctors h2{
+    text-align:center;
+  }
+  .doctors .cards{
+    margin-top:48px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:24px;
+  }
+  .doctors .card{
+    padding:20px;
+    border-radius:20px;
+  }
+  .doctors .img{
+    height:220px;
+    border-radius:16px;
+    background:var(--c6);
+    margin-bottom:16px;
+  }
+  

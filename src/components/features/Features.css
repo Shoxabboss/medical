@@ -1,0 +1,13 @@
+.features{
+    background:var(--c5);
+  }
+  .features .cards{
+    margin-top:48px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:32px;
+  }
+  .features .card{
+    padding:28px;
+  }
+  

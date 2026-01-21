@@ -1,0 +1,16 @@
+.faq .container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:64px;
+  }
+  .faq .questions{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+  }
+  .faq .image{
+    height:300px;
+    border-radius:24px;
+    background:var(--c6);
+  }
+  

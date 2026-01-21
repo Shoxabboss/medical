@@ -1,0 +1,14 @@
+.steps h2{
+    text-align:center;
+  }
+  .steps .cards{
+    margin-top:48px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:24px;
+  }
+  .steps .card{
+    text-align:center;
+    padding:32px 20px;
+  }
+  

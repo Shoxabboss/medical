@@ -1,0 +1,23 @@
+.navbar{
+    height:80px;
+    display:flex;
+    align-items:center;
+  }
+  .navbar .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+  }
+  .navbar ul{
+    display:flex;
+    gap:32px;
+    list-style:none;
+  }
+  .navbar li{
+    font-weight:500;
+    cursor:pointer;
+  }
+  .navbar .btn{
+    margin-left:24px;
+  }
+  

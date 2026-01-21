@@ -1,0 +1,15 @@
+.about .container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:64px;
+    align-items:center;
+  }
+  .about .image{
+    height:380px;
+    border-radius:24px;
+    background:var(--c6);
+  }
+  .about p{
+    margin:24px 0;
+  }
+  

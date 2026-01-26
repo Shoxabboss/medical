@@ -1,12 +1,12 @@
-/* SECTION */
+
 .about {
     background: #ffffff;
-    padding: 100px 0 170px; /* pastdan joy KATTAROQ */
+    padding: 100px 0 170px; 
     font-family: "Inter", sans-serif;
     overflow: visible;
   }
   
-  /* CONTAINER */
+
   .about__container {
     max-width: 1200px;
     margin: auto;
@@ -36,7 +36,7 @@
   /* STATS CARD */
   .about__stats {
     position: absolute;
-    bottom: -28px; /* ideal holat */
+    bottom: -28px; 
     left: 50%;
     transform: translateX(-50%);
     background: #ffffff;
